@@ -49,7 +49,10 @@ I thrive on crafting seamless user experiences, optimizing performance, and tack
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=oleg-opalko&theme=radical" alt="oleg-opalko" />
+  <img
+    src="https://streak-stats.demolab.com/?user=oleg-opalko&theme=radical"
+    alt="GitHub Streak Stats"
+  />
 </p>
 
 ---
