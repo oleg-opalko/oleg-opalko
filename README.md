@@ -109,9 +109,15 @@ I'm a Mobile & Backend Developer with **4+ years of experience** building mobile
 
 ## 📊 GitHub Analytics
 
+### 📈 GitHub Stats
+
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=oleg-opalko&show_icons=true&theme=radical&hide_border=true&rank_icon=github)
 
+### 💻 Top Languages
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=oleg-opalko&layout=compact&theme=radical&hide_border=true)
+
+### 🔥 GitHub Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=oleg-opalko&theme=radical&hide_border=true)
 
