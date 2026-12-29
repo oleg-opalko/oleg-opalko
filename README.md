@@ -1,4 +1,4 @@
-\<div align="center">
+<div align="center">
 
 # 👋 Hey, I'm Oleh Opalko
 
@@ -11,7 +11,7 @@ Building scalable backend systems and seamless cross-platform applications.
 &#x20;   \<img src="[https://komarev.com/ghpvc/?username=oleg-opalko&style=for-the-badge&color=8A2BE2&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=oleg-opalko\&style=for-the-badge\&color=8A2BE2\&label=PROFILE+VIEWS)" alt="Profile Views"/>
 &#x20; \</a>
 &#x20; \<a href="[https://github.com/oleg-opalko?tab=followers](https://github.com/oleg-opalko?tab=followers)">
-&#x20;   \<img src="[https://img.shields.io/github/followers/oleg-opalko?style=for-the-badge&color=blue&label=Followers](https://img.shields.io/github/followers/oleg-opalko?style=for-the-badge\&color=blue\&label=Followers)" alt="Followers"/>
+&#x20;   \<img src="[https://img.shields.io/github/followers/oleg-opalko?style=for-the-badge&фcolor=blue&label=Followers](https://img.shields.io/github/followers/oleg-opalko?style=for-the-badge\&color=blue\&label=Followers)" alt="Followers"/>
 &#x20; \</a>
 \</p>
 
