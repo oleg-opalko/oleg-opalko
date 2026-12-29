@@ -110,16 +110,12 @@ I'm a Mobile & Backend Developer with **4+ years of experience** building mobile
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <a href="https://github.com/oleg-opalko">
-    <img height="180" src="https://github-stats-extended.vercel.app/api?username=oleg-opalko&show_icons=true&theme=radical&hide_border=true&rank_icon=github" />
-  </a>
-  <a href="https://github.com/oleg-opalko">
-    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=oleg-opalko&layout=compact&theme=radical&hide_border=true" />
-  </a>
-</div>
+  <img src="https://github-stats-extended.vercel.app/api?username=oleg-opalko&show_icons=true&theme=radical&hide_border=true&rank_icon=github" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=oleg-opalko&layout=compact&theme=radical&hide_border=true" width="48%" />
 
-<div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=oleg-opalko&theme=radical&hide_border=true" />
+  <br/>
+
+  <img src="https://streak-stats.demolab.com/?user=oleg-opalko&theme=radical&hide_border=true" width="70%" />
 </div>
 
 ---
