@@ -31,10 +31,12 @@ I'm a Mobile & Backend Developer with **4+ years of experience** building mobile
 ![CSharp](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 
-### Mobile Development
+### 📱 Mobile Development
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![Xamarin](https://img.shields.io/badge/Xamarin-3498DB?style=flat-square&logo=xamarin&logoColor=white)
+![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Android TV](https://img.shields.io/badge/Android_TV-000000?style=flat-square&logo=android&logoColor=white)
 
 **Frameworks:** Xamarin.Forms, Xamarin Native, MVVMCross, Prism, Retrofit, Refit, ExoPlayer
