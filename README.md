@@ -1,169 +1,126 @@
-<div align="center">
 
 # 👋 Hey, I'm Oleh Opalko
 
-### Mobile & Backend Developer | 🇺🇦 Ukraine
+### Mobile & Backend Developer 🇺🇦
 
-Building scalable backend systems and seamless cross-platform applications.
+Building scalable backend systems and cross-platform applications.
 
-\<p>
-&#x20; \<a href="[https://github.com/oleg-opalko](https://github.com/oleg-opalko)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=oleg-opalko&style=for-the-badge&color=8A2BE2&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=oleg-opalko\&style=for-the-badge\&color=8A2BE2\&label=PROFILE+VIEWS)" alt="Profile Views"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/oleg-opalko?tab=followers](https://github.com/oleg-opalko?tab=followers)">
-&#x20;   \<img src="[https://img.shields.io/github/followers/oleg-opalko?style=for-the-badge&фcolor=blue&label=Followers](https://img.shields.io/github/followers/oleg-opalko?style=for-the-badge\&color=blue\&label=Followers)" alt="Followers"/>
-&#x20; \</a>
-\</p>
-
-[LinkedIn](https://linkedin.com/in/oleh-opalko-b10b7619b) • [GitHub](https://github.com/oleg-opalko)
-
-\</div>
+[![Profile Views](https://komarev.com/ghpvc/?username=oleg-opalko&style=flat-square&color=8A2BE2)](https://github.com/oleg-opalko)
+[![GitHub Followers](https://img.shields.io/github/followers/oleg-opalko?style=flat-square&color=blue)](https://github.com/oleg-opalko?tab=followers)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/oleh-opalko-b10b7619b)
 
 ---
 
-## 🧑‍💻 About Me
+## 👨‍💻 About Me
 
-I'm a passionate **Mobile & Backend Developer** with 4+ years of experience developing cross-platform applications, backend services, and streaming solutions.
+I'm a Mobile & Backend Developer with **4+ years of experience** building mobile applications, backend services, and streaming solutions.
 
-- 📱 Specialized in Android, iOS, Android TV, and cross-platform development.
-- ⚙️ Experienced in building scalable APIs with Python/Django and ASP.NET Core.
-- 🚀 Focused on clean architecture, performance optimization, and reliable systems.
-- 🤖 Exploring AI integrations, automation, and open-source technologies.
-- 📺 Built an Android TV application optimized for uninterrupted 24/7 streaming.
-- 🌍 Based in Ukraine, open to remote opportunities and collaboration.
-
-```python
-class Developer:
-    name = "Oleh Opalko"
-    role = "Mobile & Backend Developer"
-    location = "Ukraine 🇺🇦"
-
-    expertise = [
-        "Mobile Development",
-        "Backend Engineering",
-        "Performance Optimization",
-        "System Integration",
-    ]
-
-    interests = [
-        "Open Source",
-        "AI & Automation",
-        "Scalable Systems",
-    ]
-```
+- 📱 Mobile development for Android, iOS, and TV platforms.
+- ⚙️ Backend development with Python/Django and ASP.NET Core.
+- 🚀 Focused on clean architecture, performance, and reliability.
+- 🤖 Exploring AI integrations, automation, and open source.
+- 📺 Developed an Android TV app optimized for 24/7 streaming.
+- 🌍 Based in Ukraine. Open to remote opportunities.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![CSharp](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cs,kotlin](https://skillicons.dev/icons?i=python,cs,kotlin)" />
-\</p>
+### Mobile Development
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
+![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
+![Xamarin](https://img.shields.io/badge/Xamarin-3498DB?style=flat-square&logo=xamarin&logoColor=white)
+![Android TV](https://img.shields.io/badge/Android_TV-000000?style=flat-square&logo=android&logoColor=white)
 
-### 📱 Mobile Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=android,apple,dotnet](https://skillicons.dev/icons?i=android,apple,dotnet)" />
-\</p>
-
-**Technologies:** Xamarin, Xamarin.Forms, Xamarin Native, MVVMCross, Prism, Retrofit, Refit, ExoPlayer
+**Frameworks:** Xamarin.Forms, Xamarin Native, MVVMCross, Prism, Retrofit, Refit, ExoPlayer
 
 **Platforms:** Android, iOS, Android TV, Apple TV, Fire TV, Roku
 
-### ⚙️ Backend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=django,dotnet,postgres,elasticsearch](https://skillicons.dev/icons?i=django,dotnet,postgres,elasticsearch)" />
-\</p>
+### Backend Development
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
 
 **Technologies:** Django, ASP.NET Core Web API, SignalR, Entity Framework Core, PostgreSQL, Elasticsearch
 
-### 🔧 Tools & DevOps
+### Tools & DevOps
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,docker,azure,visualstudio,vscode](https://skillicons.dev/icons?i=git,docker,azure,visualstudio,vscode)" />
-\</p>
-
-**Tools:** Git, Docker, Visual Studio, Android Studio, Xcode, Azure Pipelines, CI/CD
+**Tools:** Visual Studio, Android Studio, Xcode, Git, Docker, Azure Pipelines
 
 ---
 
 ## 🚀 Featured Projects
 
-### 📺 24/7 Android TV Streaming Application
+### 📺 Android TV Streaming Application
+`Kotlin` `Android TV` `SignalR`
 
-**Kotlin · Android TV · SignalR**
-
-- Developed an Android TV application from scratch.
+- Built an Android TV application from scratch.
 - Implemented real-time updates using SignalR.
-- Optimized playback and application stability for continuous 24/7 operation.
+- Optimized application stability for continuous 24/7 streaming.
 
 ### 🧘 Fitness & Yoga Streaming Applications
-
-**Xamarin · iOS · Android · TV Platforms**
+`Xamarin` `iOS` `Android` `TV Platforms`
 
 - Developed applications for iOS, Android, Apple TV, Fire TV, and Roku.
 - Integrated deep linking and streaming functionality.
-- Improved user experience across multiple platforms.
+- Improved cross-platform user experience.
 
 ### 🛒 Agricultural Marketplace
-
-**Xamarin · .NET · Elasticsearch**
+`Xamarin` `.NET` `Elasticsearch`
 
 - Implemented push notifications and deep linking.
 - Integrated Elasticsearch-powered search.
-- Developed mobile application features and backend integrations.
+- Developed mobile features and backend integrations.
 
 ### ⚡ Electricity Monitoring System
-
-**.NET · Xamarin · Raspberry Pi**
+`.NET` `Xamarin` `Raspberry Pi`
 
 - Built a Raspberry Pi-based data collection system.
 - Developed mobile reporting applications.
-- Implemented backend API services for monitoring.
+- Implemented backend API services.
 
 ### 🏨 Massage & Spa Booking Application
+`Xamarin` `Mobile Development`
 
-**Xamarin · Mobile Development**
-
-- Improved booking experience and application UX.
-- Implemented calendar filtering.
+- Improved booking UX.
+- Implemented calendar filters.
 - Streamlined CI/CD workflows.
 
 ### 🍽️ Restaurant Management Web Application
-
-**Python · Django · PostgreSQL**
+`Python` `Django` `PostgreSQL`
 
 - Developed a CRUD-based web application.
 - Implemented role-based access control and Django Admin.
-- Optimized database queries and backend performance.
+- Optimized database queries.
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=oleg-opalko&show_icons=true&theme=radical&hide_border=true&rank_icon=github)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=oleg-opalko&show_icons=true&theme=radical&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=oleg-opalko\&show_icons=true\&theme=radical\&hide_border=true\&rank_icon=github)" alt="GitHub Stats"/>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=oleg-opalko&layout=compact&theme=radical&hide_border=true)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=oleg-opalko&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=oleg-opalko\&layout=compact\&theme=radical\&hide_border=true)" alt="Top Languages"/>
-
-\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com/?user=oleg-opalko&theme=radical&hide_border=true](https://streak-stats.demolab.com/?user=oleg-opalko\&theme=radical\&hide_border=true)" alt="GitHub Streak"/>
-
-\</div>
+![GitHub Streak](https://streak-stats.demolab.com/?user=oleg-opalko&theme=radical&hide_border=true)
 
 ---
 
 ## 🎓 Education
 
-🎓 **Master of Science — Computer Science**
+**M.Sc. in Computer Science**  
 West Ukrainian National University
 
-🎓 **Bachelor of Science — Mathematical & Computer Software Systems**
+**B.Sc. in Mathematical & Computer Software Systems**  
 Ternopil National Economic University
 
 ---
@@ -177,20 +134,15 @@ Ternopil National Economic University
 
 ## 🤝 Let's Connect
 
-I'm always interested in working on innovative mobile applications, backend systems, and challenging engineering projects.
+I'm open to collaborating on innovative mobile and backend projects.
 
-- 💼 Open to full-time remote opportunities.
-- 🚀 Available for freelance and collaborative projects.
-- 💡 Interested in mobile development, backend engineering, and AI integrations.
+- 💼 Full-time remote opportunities
+- 🚀 Freelance projects
+- 💡 Open-source collaboration
 
-\<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/oleh-opalko-b10b7619b)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/oleg-opalko)
 
-\<a href="[https://linkedin.com/in/oleh-opalko-b10b7619b](https://linkedin.com/in/oleh-opalko-b10b7619b)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/> \</a>
+---
 
-\<a href="[https://github.com/oleg-opalko](https://github.com/oleg-opalko)">   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" alt="GitHub"/> \</a>
-
-\<br/>\<br/>
-
-### 💻 Code. Build. Optimize. Repeat.
-
-\</div>
+**Code. Build. Optimize. Repeat.**
